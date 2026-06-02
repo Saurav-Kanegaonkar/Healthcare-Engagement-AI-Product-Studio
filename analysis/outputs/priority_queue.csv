@@ -1,0 +1,26 @@
+entity_id,entity_name,segment,priority_score,avg_risk_score,avg_quality_score,estimated_impact
+MEM022,Member journey 22,Growth,98.39,49.9,81.0,858979
+MEM023,Member journey 23,Growth,94.91,51.1,79.4,792899
+MEM011,Member journey 11,Strategic,84.84,50.8,80.0,657320
+MEM024,Member journey 24,Core,84.69,52.3,80.4,644243
+MEM016,Member journey 16,Strategic,83.96,49.5,81.3,661937
+MEM036,Member journey 36,Core,83.39,51.7,79.8,627780
+MEM029,Member journey 29,Growth,82.88,47.5,79.5,655947
+MEM019,Member journey 19,Growth,81.19,52.4,81.1,597428
+MEM026,Member journey 26,Watch,81.08,50.6,81.5,612739
+MEM017,Member journey 17,Growth,81.07,51.7,79.5,594263
+MEM009,Member journey 9,Growth,79.61,51.8,81.5,582170
+MEM030,Member journey 30,Strategic,79.34,51.8,80.4,573325
+MEM008,Member journey 8,Watch,78.81,49.7,79.9,582042
+MEM004,Member journey 4,Growth,78.45,49.9,80.9,579571
+MEM002,Member journey 2,Watch,78.06,48.8,81.1,584734
+MEM020,Member journey 20,Core,77.37,50.5,81.4,562029
+MEM007,Member journey 7,Core,77.21,51.5,80.6,546753
+MEM021,Member journey 21,Watch,77.06,50.5,80.2,551704
+MEM005,Member journey 5,Strategic,76.76,52.1,81.2,538228
+MEM032,Member journey 32,Growth,76.18,48.9,80.0,551991
+MEM027,Member journey 27,Core,76.06,48.8,81.6,559027
+MEM001,Member journey 1,Strategic,75.70,49.1,80.6,546305
+MEM006,Member journey 6,Strategic,75.57,51.8,80.1,518932
+MEM013,Member journey 13,Strategic,75.47,49.8,82.0,543356
+MEM010,Member journey 10,Watch,74.09,52.5,79.2,488893
