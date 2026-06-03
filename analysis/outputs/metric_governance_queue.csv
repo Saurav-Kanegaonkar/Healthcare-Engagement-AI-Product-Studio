@@ -1,0 +1,9 @@
+metric_id,metric,source_system,required_fields,privacy_classification,quality_score,freshness_sla,gap
+MET-01,ai_action_impression,Product telemetry,"Member ID, action ID, model version",PHI-adjacent,93,Daily,Ready
+MET-02,ai_action_acceptance,Product telemetry,"Action ID, channel, lifecycle segment",PHI-adjacent,91,Daily,Ready
+MET-03,guide_handoff_reason,Member services CRM,"Reason code, urgency, consent flag",PHI,84,Daily,Source ownership needed
+MET-04,clinical_copy_gate,Eval harness,"Scenario, rule result, reviewer decision",Non-PHI synthetic eval,96,On deploy,Ready
+MET-05,reward_cost_per_completion,Rewards ledger,"Reward type, amount, completion event",Financial-sensitive,88,Daily,Ready
+MET-06,preventive_task_completion,Claims and partner feeds,"Task type, completion status, lag",PHI,76,Weekly,Source ownership needed
+MET-07,llm_escalation_rate,Safety monitoring,"Reason, severity, handoff target",PHI-adjacent,89,Daily,Ready
+MET-08,member_opt_out_rate,Consent service,"Channel, campaign, timestamp",Privacy,94,Daily,Ready
