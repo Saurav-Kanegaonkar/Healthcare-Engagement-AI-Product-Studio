@@ -1,0 +1,9 @@
+segment_id,segment,lifecycle_stage,friction,members,baseline_activation_rate,baseline_engagement_rate
+SEG-01,Newly eligible employees,Activation,Low benefits familiarity,14800,0.18,0.43
+SEG-02,Frontline shift workers,Activation,Hard to reach during work hours,22600,0.14,0.38
+SEG-03,Chronic care navigators,Adherence,Care gaps and medication friction,11200,0.41,0.57
+SEG-04,Preventive care deferrers,Preventive action,Screenings delayed or avoided,18600,0.24,0.49
+SEG-05,High-intent reward seekers,Sustained engagement,Rewards motivate first action but fade,9700,0.52,0.61
+SEG-06,Caregiver households,Navigation,Family tasks and provider search complexity,12400,0.33,0.54
+SEG-07,Mental wellbeing explorers,Program discovery,Low confidence selecting support,8900,0.29,0.51
+SEG-08,Returning inactive members,Reactivation,Past use but no recent action,16300,0.09,0.34

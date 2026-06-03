@@ -1,0 +1,12 @@
+{
+  "seed": 6032026,
+  "top_opportunity": "AI next-best-action planner",
+  "top_priority_score": 84.4,
+  "top_segment": "Newly eligible employees",
+  "launch_ready_eval_scenarios": 5,
+  "human_review_eval_scenarios": 3,
+  "avg_metric_quality": 88.9,
+  "metrics_missing_owner": 2,
+  "build_now_opportunities": 3,
+  "experiment_surfaces": 5
+}

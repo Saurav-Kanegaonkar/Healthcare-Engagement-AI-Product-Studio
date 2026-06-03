@@ -6,24 +6,133 @@
   <title>Healthcare Engagement AI Product Studio</title>
   <link rel="stylesheet" href="src/styles.css">
 </head>
-<body class="ai-discovery" style="--accent:#7c3aed;--bg:#f7f2ff">
-  <main class="ai-shell">
-    <header class="ai-hero">
-      <p>AI product discovery studio</p>
-      <h1>Healthcare Engagement AI Product Studio</h1>
-      <span>Blends interview evidence, community feedback, product telemetry, competitive research, and prompt-test notes into PRD-ready choices.</span>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">AI health engagement product artifact</p>
+        <h1>Healthcare Engagement AI Product Studio</h1>
+      </div>
+      <div class="status-chip">
+        <span></span>
+        Launch package
+      </div>
     </header>
-    <section class="prd-grid">
-      <article class="memo"><b>01</b><h2>User Pull</h2><p>Power users want faster ideation, but community threads show low tolerance for black-box creative controls.</p></article>
-      <article class="memo"><b>02</b><h2>Edge Cases</h2><p>Prompt ambiguity, asset ownership, and revision memory are the highest-risk requirements before launch.</p></article>
-      <article class="memo"><b>03</b><h2>Roadmap Bet</h2><p>Ship a narrow feedback loop around saved prompts before expanding into a broader creative workflow suite.</p></article>
+
+    <section class="hero-grid" aria-label="Product summary">
+      <article class="hero-panel">
+        <p class="section-kicker">Product bet</p>
+        <h2 id="topOpportunity">Loading</h2>
+        <p class="lead">A PRD and launch decision studio for an AI-assisted next-best-health-action feature across member engagement, clinical review, experimentation, and data governance.</p>
+        <div class="hero-metrics" id="heroMetrics"></div>
+      </article>
+      <aside class="decision-panel">
+        <p class="section-kicker">Launch posture</p>
+        <div class="score-ring" id="priorityScore">0</div>
+        <p id="launchNarrative">Loading</p>
+      </aside>
     </section>
-    <section class="experiment-wall">
-      <h2>Launch Readout</h2>
-      <div><span>Activation lift</span><strong>+20%</strong></div>
-      <div><span>Escalation risk</span><strong>-21%</strong></div>
-      <div><span>Research hours</span><strong>-18</strong></div>
+
+    <nav class="tabs" aria-label="Artifact surfaces">
+      <button class="tab active" data-tab="prd">PRD</button>
+      <button class="tab" data-tab="eval">AI Eval</button>
+      <button class="tab" data-tab="rollout">Rollout</button>
+      <button class="tab" data-tab="governance">Governance</button>
+    </nav>
+
+    <section class="surface active" id="surface-prd" aria-label="PRD command center">
+      <div class="surface-heading">
+        <div>
+          <p class="section-kicker">PRD command center</p>
+          <h2>Epics, segments, and acceptance criteria</h2>
+        </div>
+        <span class="owner-pill">Product, Clinical, Data Science, Engineering</span>
+      </div>
+      <div class="split-grid">
+        <article class="panel">
+          <h3>Prioritized epics</h3>
+          <div class="epic-list" id="epicList"></div>
+        </article>
+        <article class="panel">
+          <h3>Member segments</h3>
+          <div class="segment-grid" id="segmentGrid"></div>
+        </article>
+      </div>
+      <article class="panel table-panel">
+        <h3>Opportunity scoring</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Opportunity</th>
+                <th>Segment</th>
+                <th>Decision</th>
+                <th>Score</th>
+                <th>Metric</th>
+              </tr>
+            </thead>
+            <tbody id="opportunityRows"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <section class="surface" id="surface-eval" aria-label="AI evaluation lab">
+      <div class="surface-heading">
+        <div>
+          <p class="section-kicker">AI evaluation lab</p>
+          <h2>LLM scenarios, safety gates, and review paths</h2>
+        </div>
+        <span class="owner-pill">Eval harness plus human review</span>
+      </div>
+      <div class="eval-grid" id="evalGrid"></div>
+    </section>
+
+    <section class="surface" id="surface-rollout" aria-label="Experiment and rollout planner">
+      <div class="surface-heading">
+        <div>
+          <p class="section-kicker">Experiment planner</p>
+          <h2>Feature flags, success metrics, and guardrails</h2>
+        </div>
+        <span class="owner-pill">A/B test ready</span>
+      </div>
+      <div class="experiment-lanes" id="experimentLanes"></div>
+    </section>
+
+    <section class="surface" id="surface-governance" aria-label="Metrics and data governance">
+      <div class="surface-heading">
+        <div>
+          <p class="section-kicker">Metrics governance</p>
+          <h2>Instrumentation, privacy class, and data quality</h2>
+        </div>
+        <span class="owner-pill">HIPAA-aware product controls</span>
+      </div>
+      <div class="governance-grid">
+        <article class="panel">
+          <h3>Readiness by source</h3>
+          <div id="metricBars"></div>
+        </article>
+        <article class="panel table-panel">
+          <h3>Governance queue</h3>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Metric</th>
+                  <th>Source</th>
+                  <th>Privacy</th>
+                  <th>Quality</th>
+                  <th>Gap</th>
+                </tr>
+              </thead>
+              <tbody id="metricRows"></tbody>
+            </table>
+          </div>
+        </article>
+      </div>
     </section>
   </main>
+  <script src="src/app_payload.js"></script>
+  <script src="src/app.js"></script>
 </body>
 </html>
